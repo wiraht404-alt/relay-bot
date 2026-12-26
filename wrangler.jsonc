@@ -1,0 +1,8 @@
+{
+  "name": "relay-bot",
+  "main": "worker.js",
+  "compatibility_date": "2026-01-01",
+  "durable_objects": { "bindings": [{ "name": "BOT", "class_name": "Relay" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Relay"] }],
+  "triggers": { "crons": ["* * * * *"] }
+}
